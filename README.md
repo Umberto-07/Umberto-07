@@ -2,8 +2,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:071426,100:123D5A&text=SAGBO%20GWENHAEL&fontSize=43&fontColor=00E5FF&fontAlignY=45&animation=fadeIn&desc=EMBEDDED%20SYSTEMS%20%7C%20IoT%20DEVELOPER&descSize=17&descAlignY=70" width="100%" alt="SAGBO GWENHAEL"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=⚡+Embedded+Systems+%26+IoT;🔌+Electronics+%26+Prototyping;💻+Software+Development;🚀+Building+Intelligent+Solutions" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Embedded+Systems+%26+IoT;Electronics+%26+Prototyping;Software+Development;Building+Intelligent+Solutions" alt="Animated introduction"/>
 
 </div>
 
