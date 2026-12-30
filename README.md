@@ -1,93 +1,128 @@
-# 👋 Bonjour, je suis SAGBO Gwenhael
+<div align="center">
 
-\<h3 align="center">Embedded Systems & IoT | Electronics | Software Development\</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:071A2C,50:103B5C,100:087E9B&text=SAGBO%20GWENHAEL&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=Embedded%20Systems%20%7C%20IoT%20%7C%20Electronics&descSize=15&descAlignY=65&descColor=C9EAF5" width="100%" />
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00CFFF&center=true&vCenter=true&width=650&lines=Embedded+Systems+%26+IoT;Electronics+%26+Prototyping;Software+Development;Always+Learning%2C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=00CFFF\&center=true\&vCenter=true\&width=650\&lines=Embedded+Systems+%26+IoT;Electronics+%26+Prototyping;Software+Development;Always+Learning%2C+Always+Building)" alt="Typing SVG" />
-\</p>
+<br/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=16C7E8&center=true&vCenter=true&width=650&lines=Embedded+Systems+%26+IoT;Electronics+%26+Prototyping;Software+Development;Building+Ideas+Into+Technology" alt="Animated introduction" />
 
-## 🚀 À propos de moi
+<br/>
 
-Étudiant en Systèmes Embarqués et IoT à l'IFRI, passionné par l'électronique, la programmation et la conception de solutions technologiques.
+<a href="mailto:simanol733@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-087E9B?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/Umberto-07">
+  <img src="https://img.shields.io/badge/GitHub-Umberto--07-172B3A?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-Je m'intéresse particulièrement à :
-
-- 🔌 La conception de systèmes électroniques.
-- 🤖 Les systèmes embarqués et l'IoT.
-- 💻 Le développement logiciel.
-- 🧠 L'intelligence artificielle.
-- ⚙️ L'automatisation et les systèmes intelligents.
-
-Mon objectif : concevoir des solutions concrètes en combinant électronique et informatique.
+</div>
 
 ---
 
-## 🛠️ Technologies & outils
+## PROFILE
 
-**Systèmes embarqués et électronique**
+I'm a student in **Embedded Systems and IoT at IFRI**, interested in designing and developing technological solutions that combine electronics, programming and intelligent systems.
 
-Arduino • ESP32 • C/C++ • HC-SR04 • Proteus • Capteurs électroniques
+My areas of interest include:
 
-**Développement logiciel**
+- Embedded systems and connected devices.
+- Electronic design and prototyping.
+- IoT and automation.
+- Software development.
+- Artificial intelligence.
 
-Python • C • C++ • HTML • CSS
-
-**Outils**
-
-Git • GitHub • VS Code • Linux
-
----
-
-## 🔌 Systèmes embarqués & IoT
-
-Mes réalisations dans le domaine des systèmes embarqués et de l'automatisation.
-
-| Projet                                | Description                                               |
-| ------------------------------------- | --------------------------------------------------------- |
-| 💧 Surveillance intelligente de l'eau | Gestion d'un réservoir de secours avec pompe automatique. |
-| 🚨 Détecteur de présence              | Système de détection de présence.                         |
-| 📡 ECHOVION                           | Projet de radar à ultrasons basé sur le HC-SR04.          |
-| ⏱️ Gestion Pomodoro                   | Système de gestion de sessions de travail et de pause.    |
-| 🌱 HYDROCYCLE                         | Système de drainage et d'irrigation.                      |
+My goal is to transform ideas into practical, functional and useful technological solutions.
 
 ---
 
-## 💻 Développement logiciel
+## TECHNICAL SKILLS
 
-| Projet                   | Description                                                                               |
-| ------------------------ | ----------------------------------------------------------------------------------------- |
-| IFRI MENTOR LINK         | Participation au développement du backend d'une plateforme de mentorat.                   |
-| EVER AFTER EVENTS        | Site web dédié aux mariages et événements — 2ᵉ place au concours « Construire ensemble ». |
-| FOLIO CREATOR            | Projet de création de portfolios.                                                         |
-| AGENDA en C              | Programme de gestion de contacts : ajout, recherche et suppression.                       |
-| Tests de sécurité Python | Scripts de tests de sécurité applicative.                                                 |
+### Embedded Systems & Electronics
+
+<p>
+<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+<img src="https://img.shields.io/badge/Proteus-1769AA?style=flat-square" />
+<img src="https://img.shields.io/badge/HC--SR04-0B7285?style=flat-square" />
+</p>
+
+### Programming & Web
+
+<p>
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+</p>
+
+### Tools & Environment
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+</p>
 
 ---
 
-## 📊 GitHub Statistics
+## FEATURED PROJECTS
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Umberto-07&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Umberto-07\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Umberto-07&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Umberto-07\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+### Embedded Systems & IoT
+
+| Project | Description |
+|:--|:--|
+| **Water Monitoring System** | Smart water reservoir monitoring with automatic pump management. |
+| **Presence Detection System** | Electronic system for detecting presence. |
+| **ECHOVION** | Ultrasonic radar project based on the HC-SR04 sensor. |
+| **HYDROCYCLE** | Drainage and irrigation system. |
+| **Pomodoro Management System** | System for managing work and break sessions. |
+
+### Software Development
+
+| Project | Description |
+|:--|:--|
+| **IFRI MENTOR LINK** | Contribution to the backend development of a mentoring platform. |
+| **EVER AFTER EVENTS** | Website dedicated to weddings and events — 2nd place in the "Construire ensemble" competition. |
+| **FOLIO CREATOR** | Portfolio creation project. |
+| **AGENDA – C** | Contact management program: adding, searching and deleting contacts. |
+| **Python Security Tests** | Scripts for application security testing. |
 
 ---
 
-## 🐍 My Contributions
+## GITHUB STATISTICS
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Umberto-07/Umberto-07/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Umberto-07/Umberto-07/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
-\</p>
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Umberto-07&show_icons=true&theme=transparent&hide_border=true&title_color=16C7E8&icon_color=16C7E8&text_color=9FB4C7" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Umberto-07&layout=compact&theme=transparent&hide_border=true&title_color=16C7E8&text_color=9FB4C7" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Umberto-07&bg_color=071A2C&color=9FB4C7&line=16C7E8&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
 
 ---
 
-## 📫 Contact
+## CONTACT
 
-- GitHub : [@Umberto-07](https://github.com/Umberto-07)
-- Email : [simanol733@gmail.com](mailto\:simanol733@gmail.com)
+<div align="center">
 
----
+<a href="mailto:simanol733@gmail.com">
+<img src="https://img.shields.io/badge/Email-simanol733%40gmail.com-087E9B?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\<p align="center">
-&#x20; \<i>Building, experimenting and improving — one project at a time.\</i>
-\</p>
+<a href="https://github.com/Umberto-07">
+<img src="https://img.shields.io/badge/GitHub-Umberto--07-172B3A?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
+<br/><br/>
+
+**Building. Experimenting. Improving.**
+
+<sub>© SAGBO Gwenhael</sub>
+
+</div>
